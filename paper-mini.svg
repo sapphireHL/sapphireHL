@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="64" viewBox="0 0 480 64" role="img" aria-label="sapphireHL · 游迹游戏档案卡"><title>sapphireHL · 游迹游戏档案卡</title><desc>sapphireHL 的动态游戏档案卡片 (PSN · Steam)</desc><defs>
+    <linearGradient id="ec-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcfaf5"/>
+      <stop offset="55%" stop-color="#f4efe5"/>
+      <stop offset="100%" stop-color="#efe9dc"/>
+    </linearGradient>
+    <radialGradient id="ec-ga" cx="84%" cy="14%" r="64%">
+      <stop offset="0%" stop-color="#d9b97a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#d9b97a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ec-gb" cx="12%" cy="94%" r="58%">
+      <stop offset="0%" stop-color="#93b4dc" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#93b4dc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ec-rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#9c6411" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ec-sh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ec-rf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#234a80" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#b5812b" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="ec-clip"><rect x="0.5" y="0.5" width="479" height="63" rx="14"/></clipPath>
+  <clipPath id="ec-cn"><rect x="44.0" y="6.0" width="124.0" height="52.0"/></clipPath><clipPath id="ec-cs"><rect x="180.0" y="4.0" width="288.0" height="56.0"/></clipPath><clipPath id="ec-rt"><rect x="202.0" y="38.5" width="256.0" height="18.5"/></clipPath></defs><style> .ec-glow.ec-live{animation:ec-breathe 5.6s ease-in-out infinite} .ec-sheen.ec-live{animation:ec-sweep 7.5s ease-in-out infinite} .ec-glow.ec-static{opacity:.88} .ec-sheen.ec-static{opacity:.28} @keyframes ec-breathe{0%,100%{opacity:.74}50%{opacity:1}} @keyframes ec-sweep{0%{transform:translateX(-110%);opacity:0}18%{opacity:1}58%{transform:translateX(195%);opacity:0}100%{transform:translateX(195%);opacity:0}} @media (prefers-reduced-motion:reduce){.ec-glow,.ec-sheen{animation:none!important}.ec-glow{opacity:.88}.ec-sheen{opacity:.25;transform:none}} </style>
+    <g clip-path="url(#ec-clip)">
+      <rect width="480" height="64" fill="url(#ec-bg)"/>
+      <rect class="ec-glow ec-live" width="480" height="64" fill="url(#ec-ga)"/>
+      <rect width="480" height="64" fill="url(#ec-gb)"/>
+      <g opacity="0.22" fill="none" stroke="#9c6411" stroke-width="0.9"><path d="M12 18 L12 12 L18 12 M462 12 L468 12 L468 18 M12 46 L12 52 L18 52 M462 52 L468 52 L468 46"/></g>
+      <g class="ec-sheen ec-live">
+        <rect x="67" y="-64" width="163" height="192" transform="skewX(-22)" fill="url(#ec-sh)"/>
+      </g>
+    </g>
+    <rect x="0.5" y="0.5" width="479" height="63" rx="14" fill="none" stroke="rgba(23,26,33,0.12)" stroke-width="1"/>
+    <line x1="26" y1="1" x2="454" y2="1" stroke="url(#ec-rim)" stroke-width="1"/>
+  <g><circle cx="26" cy="32" r="14.2" fill="none" stroke="#234a80" stroke-opacity="0.4" stroke-width="1.2"/><circle cx="26" cy="32" r="13" fill="#e4ddd0"/><text x="26" y="36.68" text-anchor="middle" fill="#171a21" font-size="12" font-weight="700" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">S</text></g><g clip-path="url(#ec-cn)"><text x="46" y="30.0" fill="#171a21" font-size="13.5" font-weight="800" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">sapphireHL</text><text x="46" y="44.5" fill="#656e7d" font-size="9" font-weight="600" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">PSN · Steam</text></g><line x1="172" y1="11" x2="172" y2="53" stroke="rgba(23,26,33,0.1)" stroke-width="0.85"/><g clip-path="url(#ec-cs)"><text x="217.5" y="20" text-anchor="middle" fill="#9c6411" font-size="12" font-weight="800" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">68</text><text x="217.5" y="31.5" text-anchor="middle" fill="#656e7d" font-size="8.2" font-weight="600" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">完美</text><text x="288.5" y="20" text-anchor="middle" fill="#171a21" font-size="12" font-weight="800" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">246</text><text x="288.5" y="31.5" text-anchor="middle" fill="#656e7d" font-size="8.2" font-weight="600" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">游戏</text><text x="359.5" y="20" text-anchor="middle" fill="#171a21" font-size="12" font-weight="800" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">79%</text><text x="359.5" y="31.5" text-anchor="middle" fill="#656e7d" font-size="8.2" font-weight="600" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">完成率</text><text x="430.5" y="20" text-anchor="middle" fill="#171a21" font-size="12" font-weight="800" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">3,210h</text><text x="430.5" y="31.5" text-anchor="middle" fill="#656e7d" font-size="8.2" font-weight="600" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">时长</text></g><g><rect x="182.0" y="38.5" width="284.0" height="18.5" rx="6" fill="rgba(23,26,33,0.042)" stroke="rgba(23,26,33,0.085)" stroke-width="0.8"/><circle cx="193.0" cy="47.8" r="2.4" fill="#4a5261"/><g clip-path="url(#ec-rt)"><text x="202.0" y="51.1" fill="#4a5261" font-size="9.5" font-weight="600" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif">深海迷航 · 12月24日 游玩 · 奖杯 4/18</text></g></g></svg>
